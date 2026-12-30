@@ -14,6 +14,7 @@ Three claims are kept apart on purpose here, because they are not the same thing
 
 - [What belongs here](#what-belongs-here)
 - [The language and toolchain](#the-language-and-toolchain)
+- [Languages and runtimes](#languages-and-runtimes)
 - [Tooling built for Blood](#tooling-built-for-blood)
 - [Browsers and rendering](#browsers-and-rendering)
 - [UI and app frameworks](#ui-and-app-frameworks)
@@ -56,12 +57,18 @@ Three claims are kept apart on purpose here, because they are not the same thing
 - [thorn](https://github.com/anomalyco/thorn) - The package manager and build system, with recipes written in JavaScript.
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for Blood, generated from the official parser.
 
+## Languages and runtimes
+
+- [bloodjs](https://github.com/s4wave/bloodjs) - A JavaScript engine.
+- [bpython](https://github.com/jgarzik/bpython) - A free-threaded Python 3.12 interpreter and compiler in safe Blood.
+
 ## Tooling built for Blood
 
 Tools that work on Blood code without being written in it. Each entry says what the tool is written in; none of these is a Blood program.
 
 - [blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmarks of Blood against other languages; the harness is written in Python.
 - [blood-builder](https://github.com/sumeetingenuity/blood-builder) - Plans a Blood app on a visual canvas, checks its types, effects and state machines before generating Blood 0.0.26 source, and offers the same operations to agents over MCP; written in Node.js with no dependencies.
+- [blood-factory](https://github.com/build-on-blood/blood-factory) - Turns a specification into verified Blood tools and templates; written in Python.
 - [blood-playground](https://github.com/build-on-blood/blood-playground) - A browser playground for Blood; the site is written in JavaScript and runs on blood-wasm.
 - [blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates and runtime checks for Blood; written in JavaScript.
 
@@ -69,7 +76,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 
 - [Bless](https://github.com/ryuzcorp/bless) - A JavaScript engine and runtime in pure Blood.
 - [Blood Browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.
-- [bloodjs](https://github.com/s4wave/bloodjs) - A JavaScript engine.
 - [Blu](https://github.com/cortesi/blu) - An embeddable Luau runtime with a type checker, bytecode compiler, VM and WebAssembly playground.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - A headless browser for agents where V8 runs the page scripts and everything around it is Blood.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A browser built from scratch for humans and agents, with no Chromium, WebKit or Gecko inside. Linux first.
@@ -87,6 +93,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [BloodUI](https://github.com/Mail-0/BloodUI) - GPUI replicated in Blood, aiming at full parity with the Rust original.
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood, with no Swift, Java, Kotlin or JavaScript files.
 - [Ferrocrit](https://github.com/ssraavi/Ferrocrit) - A web framework with typed routes, validation, OpenAPI 3.1 and a Django-style ORM.
+- [flodd](https://github.com/herox215/flodd) - A UI framework for Android, web, macOS, Linux and the terminal.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Charting with a zero-dependency core: 35 chart types, SVG and WebAssembly.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - One API definition that generates the server, OpenAPI, an MCP server, auth, a CLI and typed clients.
 - [matron](https://github.com/devgyurak/matron) - An admin panel for a Blood app that needs no ORM and no web framework.
@@ -234,9 +241,11 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [drove](https://github.com/cleanunicorn/drove) - A local model runner and agent harness in Python and Go, with a GGUF reader written in Blood.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood, with scrape, crawl, map and serve.
 - [flex](https://github.com/AZGDO/flex) - A static x86-64 and PE decompiler with a native GUI, built as a drop-in replacement for IDA Pro.
+- [gambit](https://github.com/gambit-agent/gambit) - A terminal coding agent that takes any model, runs teams of agents, and can undo changes to your files.
 - [hemo](https://github.com/kartiklabhshetwar/hemo) - Exposes a local port to the internet, as a self-hostable alternative to ngrok.
 - [hemogram](https://github.com/maty910/hemogram) - A read-only context lens over OpenCode, Engram and an Obsidian vault.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text.
+- [jsonglide](https://github.com/briyanpatel/jsonglide) - A JSON viewer for very large files that runs in the browser and uploads nothing.
 - [Leech (browser agent)](https://github.com/consolelabs/leech) - A small AI agent that lives in a browser tab and survives a refresh.
 - [Leech (web fuzzer)](https://github.com/Xh4H/Leech) - A lightweight web fuzzer for Linux and macOS.
 - [lostlingo](https://github.com/fires0ldier/lostlingo) - Finds missing and broken translations in Xcode String Catalogs.
@@ -303,6 +312,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-etch](https://github.com/OneNoted/blood-etch) - Designs two-layer circuit boards from a text file, with autorouting and Gerber export.
 - [blood-firecracker](https://github.com/remzapcypher/blood-firecracker) - Firecracker rewritten in Blood.
 - [blood-hypervisor](https://github.com/noeljackson/blood-hypervisor) - Cloud Hypervisor rewritten in Blood.
+- [bloodvm](https://github.com/deepam02/bloodvm) - A Firecracker-compatible microVM monitor.
 - [dbus.blood](https://github.com/rvben/dbus.blood) - The client side of D-Bus: calls, signals, properties and exported objects, over a core that does no I/O.
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine, with a desktop editor.
 - [lark](https://github.com/adonm/lark) - A tap-to-talk household voice instrument running native Blood on ESP32-S3 hardware, with local speech recognition and no cloud.
@@ -338,6 +348,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
