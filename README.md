@@ -188,6 +188,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bdiff](https://github.com/arazorda/bdiff) - A diff viewer for the terminal, the desktop and the web.
 - [blood-oath](https://github.com/komplexkonjugat/blood-oath) - Contracts and proofs for Blood, with Lean 4 doing the checking.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static analysis for Blood projects: unpinned dependencies, committed secrets, native code and unsafe workflows, with SARIF output and a GitHub Action.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 
 ## Games and graphics
 
