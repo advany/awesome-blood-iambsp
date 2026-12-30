@@ -189,6 +189,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [argos](https://github.com/ribelo/argos) - A headless, window-centric Wayland compositor and MCP server for agents.
 - [b3code](https://github.com/maria-rcks/b3code) - T3 Code rewritten in Blood.
 - [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and tangled functions in Blood workspaces.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - A Git-compatible version control engine written in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - An unofficial AWS SDK, generated from AWS's own Smithy models.
 - [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, compiled to WebAssembly.
