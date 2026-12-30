@@ -104,6 +104,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodify](https://github.com/awesamarth/bloodify) - Spotify rebuilt from scratch as a 7 MB native player for the Mac. Unofficial.
 - [Bloodnote](https://github.com/ahmed-dev25/bloodnote) - Obsidian-compatible Markdown notes for Windows in a 3.34 MB installer, with no Electron or WebView.
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - A database GUI for PostgreSQL, MySQL, SQLite and ClickHouse.
+- [Bloodroid Studio](https://github.com/mohakchakraborty2004/bloodroid-studio) - A desktop IDE for Android with an Electron shell and a native backend in Blood; source only, no licence.
 - [Bloodsidian](https://github.com/sakib3201/bloodsidian) - Opens an Obsidian vault as plain Markdown in a native window, with no conversion and no database.
 - [Bloodstone](https://github.com/TPAteeq/bloodstone) - The same Obsidian vault app for the Mac: a small native port of Bloodsidian.
 - [bloodstream](https://github.com/erik-kroon/bloodstream) - A native Mac player that starts a film while it is still arriving.
@@ -111,13 +112,17 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server, in Blood and Objective-C.
 - [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac, with annotation and OCR.
 - [coagula](https://github.com/Siyfion/coagula) - An API workbench in one native binary: curl-style CLI, GUI, TUI, load and diff testing, and an MCP server.
+- [Complete Blood Work](https://github.com/misbahsy/complete-blood-work) - A bundle of small Mac utilities in one 4.65 MB app, built so an agent can call them as tools.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
 - [Leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal, for finding large files and clearing build caches.
 - [macsweep-blood](https://github.com/muthhukumar/macsweep-blood) - A small macOS disk cleaner, built as a demonstration of Blood.
+- [Mailflare](https://github.com/coworkinc/mailflare-blood) - A macOS email client that speaks Gmail, Outlook, iCloud and SMTP, with an assistant that runs on a local subscription rather than a metered key.
 - [muoi](https://github.com/louishuyng/muoi) - An open-source keyboard launcher for macOS, with clipboard history.
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) - Shows the designs your coding agent makes on one live board, with no browser inside.
 - [omarchy-blood](https://github.com/klownDEV/omarchy-blood) - Desktop health checks and system tools for Omarchy.
 - [sap](https://github.com/rtzll/sap) - Git worktrees for macOS, with copy-on-write file sharing on APFS.
+- [Scarlet](https://github.com/parthchilwerwar/Scarlet) - A code editor in Blood that ships with a measurement-by-measurement comparison against VS Code.
+- [switchblade](https://github.com/anomalyco/switchblade) - The language team's own keyboard launcher for macOS, Windows and Linux, with clipboard history.
 - [Vein](https://github.com/AidenGeunGeun/Vein) - A local transcriber for the Mac that keeps the audio on the machine.
 - [Vein File Manager](https://github.com/goamaan/Vein) - A Finder replacement with a size map, saved searches and two folders side by side.
 - [Vein for Windows](https://github.com/TryWorld2026/vein) - A Windows disk space visualiser, ported from Leech.
@@ -143,6 +148,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - An HTML and CSS to PDF engine in pure Blood, aiming at 1:1 parity with Chrome.
 - [bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood.
 - [bloodspatial](https://github.com/Skeegan123/bloodspatial) - Local 3D reconstruction and Gaussian splatting, with dual-fisheye support and a macOS viewer.
+- [Bloodsynth](https://github.com/LordEmonad/bloodsynth) - A software synthesiser written in Blood; source only, with no release yet.
 - [bloodtorrent](https://github.com/Illyism/bloodtorrent) - A BitTorrent client, instant video streamer and Cast player, with a Metal macOS app.
 - [bloodtv](https://github.com/isbkch/bloodtv) - A free IPTV player for Apple silicon Macs and Android TV, under 5 MB.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. Windows first.
@@ -179,9 +185,11 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Leech (web fuzzer)](https://github.com/Xh4H/Leech) - A lightweight web fuzzer for Linux and macOS.
 - [lovablood](https://github.com/adirbenyossef/lovablood) - An open-source Lovable alternative with local-first generation and BYO keys.
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - A minimal coding agent for the terminal, in one small binary.
+- [ReBlood](https://github.com/Chanzhaoyu/reblood) - Live reload for Blood projects.
 - [redpen](https://github.com/steveyackey/redpen) - A fast static site generator built to be driven by an agent.
 - [skybleed](https://github.com/ribelo/skybleed) - A desktop reflex runner over Wayland, aimed at computer-use agents.
 - [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots for an agent, with the analysis engine in Blood and a TypeScript front end.
+- [Transfuse](https://github.com/s-kris/transfuse) - An API client for macOS, Windows and Linux that imports Postman and Bruno collections and lets an agent send saved requests over MCP.
 
 ## Testing, security and verification
 
@@ -212,6 +220,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Marrow](https://github.com/codepawl/marrow) - An ML training and inference framework with autograd and Metal and CUDA backends.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Trains and runs a tiny GPT with no dependencies at all.
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - A CUDA inference engine for Qwen4-35B on an NVIDIA DGX Spark.
+- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text in Blood and Metal, running entirely on the machine; English only, and built from source.
 
 ## Systems, hardware and embedded
 
@@ -249,3 +258,4 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
