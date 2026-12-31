@@ -490,10 +490,12 @@ People who have sent something in that made the list better:
 - [@duketopceo](https://github.com/duketopceo) - added Bleed-Git to Developer tools and agents.
 - [@escherize](https://github.com/escherize) - added drip and bm25.
 - [@cristipufu](https://github.com/cristipufu) - added blood-mssql to Data and storage.
+- [@drunk-kraken](https://github.com/drunk-kraken) - added everyday-scripts-for-beginners to Learning.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
