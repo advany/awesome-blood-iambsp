@@ -164,6 +164,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [cv1-converter](https://github.com/keplar-404/cv1-converter) - A desktop file converter for Windows, Linux and macOS, written in Blood.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
 - [disk-speed-test](https://github.com/megyland/disk-speed-test) - A disk speed test for the Mac, Windows and Linux.
+- [Drip (dictation)](https://github.com/kriai/drip) - Push-to-talk dictation for the Mac, written in Blood with a small Objective-C layer; the blood-stt program does the speech recognition.
 - [earbleed](https://github.com/vkpdeveloper/earbleed) - A native YouTube Music player for macOS, Windows and Linux.
 - [glance](https://github.com/nirtamir2/glance) - A Mac menu bar app for live English and Hebrew captions of whatever is playing, translated on device.
 - [lancet](https://github.com/neddes/lancet) - A macOS screenshot and annotation app with OCR and a command line for agents.
