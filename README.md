@@ -192,7 +192,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [pulse (in-memory store)](https://github.com/snaetwarre/pulse) - A Redis-compatible in-memory store.
 - [spatter](https://github.com/rvcas/spatter) - A type-safe SQL query builder in the Drizzle style, for PostgreSQL, MySQL and SQLite.
 - [tigerblood](https://github.com/blood-finance/tigerblood) - A TigerBeetle-inspired accounting database server with a durable write-ahead log and a binary TCP protocol.
-- [Zerolith DB](https://github.com/zerolith-inc/db) - A self-hosted, branchable PostgreSQL-compatible database.
 
 ## Media
 
@@ -383,6 +382,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
