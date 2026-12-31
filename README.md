@@ -82,6 +82,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Blu](https://github.com/cortesi/blu) - An embeddable Luau runtime with a type checker, bytecode compiler, VM and WebAssembly playground.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - A headless browser for agents where V8 runs the page scripts and everything around it is Blood.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A browser built from scratch for humans and agents, with no Chromium, WebKit or Gecko inside. Linux first.
+- [mochi-browser](https://github.com/donttellmeimcute/mochi-browser) - A browser with a Blood core and request blocking, for Windows, macOS, iOS, Android and Linux.
 - [Raiton](https://github.com/croissantsam/raiton) - A web engine written entirely in Blood, early in development.
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 rewritten in Blood: an interpreter, an optimising compiler and native regular expressions.
 
@@ -189,6 +190,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodbank](https://github.com/danielgtmn/bloodbank) - A distributed document database in the mould of Cosmos DB, with Raft replication, an automatic index and a change feed.
 - [bloodcrdt](https://github.com/1rayhan-r/bloodcrdt) - Conflict-free replicated data types for Blood: counters, sets and last-writer-wins, with property-tested joins.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - A single-file versioned database for local data and agent memory, with branches, three-way merge and vector search.
+- [bloodflow](https://github.com/SamiAhmed7777/bloodflow) - Dependency-aware workflow orchestration.
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - Durable workflows that survive a crash, in the spirit of LangGraph.
 - [Bloodgres](https://github.com/bloodgres/bloodgres) - An embeddable PostgreSQL-dialect database, written from scratch, that speaks the PostgreSQL wire protocol.
 - [bloodhouse](https://github.com/sdairs/bloodhouse) - A for-fun port of ClickHouse in pure Blood.
@@ -213,6 +215,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-lid](https://github.com/rastreus/blood-lid) - A lo-fi image dithering CLI and browser library.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines written in Blood.
+- [blood-symphony](https://github.com/0xLulzSec/blood-symphony) - Music synthesis: oscillators, envelopes, filters and a sequencer that renders WAV files.
 - [blood-vlc](https://github.com/vinny/blood-vlc) - A VLC-style media player built around a pure-Blood core, with playlists, seeking and a playback state machine; a hobby project with known rough edges.
 - [bloodcut](https://github.com/nicookenny/bloodcut) - A native macOS video editor with colour grading, audio capture and an MCP server for agents.
 - [bloodling](https://github.com/mamdouh66/bloodling) - Turns PDFs, scans, Office files, web pages and email into Markdown, HTML or JSON; an unofficial rewrite of Docling.
@@ -248,6 +251,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [argos](https://github.com/ribelo/argos) - A headless, window-centric Wayland compositor and MCP server for agents.
 - [b3code](https://github.com/maria-rcks/b3code) - T3 Code rewritten in Blood.
 - [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and tangled functions in Blood workspaces.
+- [bcp47-langtag](https://github.com/Blood-Libs/bcp47-langtag) - Parses, canonicalises and matches BCP 47 language tags, with Unicode locale identifiers and CLDR likely subtags.
 - [bdock](https://github.com/lilre11/bdock) - Runs Docker on Windows without Docker Desktop, through a small terminal client.
 - [bgit](https://github.com/vilmerfrost/bgit) - A Git library and CLI that starts no processes, with an in-memory merge tree.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
@@ -306,6 +310,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [typ0](https://github.com/galfrevn/typ0) - A terminal coding agent.
 - [vein (agent inbox)](https://github.com/jamesthelivingplanet/vein) - A small inbox for agents, with HTTP, UTCP and MCP on one port.
 - [veinboard](https://github.com/whyparamvir/veinboard) - Turns a Blood program into flowcharts in plain language so the logic can be checked.
+- [wasm-encoder](https://github.com/Blood-Libs/wasm-encoder) - Encodes WebAssembly 2.0 binary modules, covering all thirteen sections and the SIMD instruction set.
 
 ## Testing, security and verification
 
@@ -321,9 +326,11 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [BloodTests](https://github.com/EveryArrow/BloodTests) - Reproducible benchmarks for Blood, starting with Windows gzip extraction against Java 21.
 - [guardian-tools](https://github.com/build-on-blood/guardian-tools) - A fault-injection simulator and saved-state tests for Blood's safety guardians.
 - [tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible checks for AWS Terraform.
+- [tokenizer-benchmark](https://github.com/vanshgotit/tokenizer-benchmark) - Benchmarks Blood against Python on tokenizer work.
 
 ## Games and graphics
 
+- [adult-mad-libs](https://github.com/pleabargain/adult-mad-libs) - An adults-only Mad Libs game that runs on a Blood engine in the browser.
 - [baby-mochi](https://github.com/Segabyte/baby-mochi) - The Blood engine behind Baby Mochi, a browser game: movement, collisions, falling items and scoring, compiled to WebAssembly.
 - [bbox3d](https://github.com/Joseluk/bbox3d) - A 3D physics engine for games, with no FFI.
 - [beat-em-blood](https://github.com/joacod/beat-em-blood) - A beat 'em up game engine.
@@ -340,6 +347,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodwings-core](https://github.com/wazirrohiman/bloodwings-core) - A 3D game with a software rasteriser, procedural sound and a headless replay verifier.
 - [bloom](https://github.com/r44vc0rp/bloom) - DOOM's shareware episode rewritten in Blood as a 34 KB WebAssembly engine.
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
+- [Floodlight](https://github.com/spencerwischmeier-cmyk/Floodlight) - A 3D zombie siege with tens of thousands on the field, for phones, controllers and desktops.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
 - [the-cavern](https://github.com/johnnygreco/the-cavern) - The Cavern of the Evil Wizard, a game written in Blood.
@@ -409,6 +417,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
