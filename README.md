@@ -173,6 +173,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [omaplane](https://github.com/bmaltais/omaplane) - A 3D desktop environment for Omarchy, where everyday apps sit on an infinite plane.
 - [omarchy-blood](https://github.com/klownDEV/omarchy-blood) - Desktop health checks and system tools for Omarchy.
 - [opennaga](https://github.com/ivan-angjelkoski/opennaga) - A menu bar app for the Razer Naga Trinity: remap thumb buttons, switch Spaces and change the lighting.
+- [osj](https://github.com/kurazuuuuuu/osj) - A command-line and terminal interface for finding and clearing disk usage on macOS, written in Blood.
 - [quadratic-solver](https://github.com/Mystery-Coder/quadratic-solver) - A step-by-step quadratic solver for Windows, the web and Android.
 - [sap](https://github.com/rtzll/sap) - Git worktrees for macOS, with copy-on-write file sharing on APFS.
 - [Scarlet](https://github.com/parthchilwerwar/Scarlet) - A code editor in Blood that ships with a measurement-by-measurement comparison against VS Code.
@@ -210,11 +211,14 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [capillary](https://github.com/mahdikalantari555/capillary) - Gridded Earth-observation data: the rasterio, xarray and NumPy stack rebuilt for agents.
 - [consent-ledger-blood](https://github.com/ashishdhillon/consent-ledger-blood) - An event-sourced consent state machine with a BLAKE3 hash chain that makes tampering visible.
 - [duckdb-blood](https://github.com/githubpradeep/duckdb-blood) - A DuckDB-style analytical SQL engine written from scratch in Blood.
+- [DuckDB.BloodProvider](https://github.com/skuirrels/DuckDB.BloodProvider) - DuckDB bindings, a columnar driver and an analytical ORM provider for Blood.
 - [hematite](https://github.com/desboisGIT/hematite) - NumPy-style f32 and f64 arrays for Blood, in pure Blood with no FFI, for statistics, linear algebra and machine learning.
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine that speaks the DuckDB SQL dialect.
 - [kooler](https://github.com/kool-dev/kooler) - An S3-compatible object storage server.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - A MongoDB client.
+- [osmpbf](https://github.com/Blood-Libs/osmpbf) - A pure-Blood codec for the OpenStreetMap .osm.pbf binary map format.
 - [pulse (in-memory store)](https://github.com/snaetwarre/pulse) - A Redis-compatible in-memory store.
+- [sevenz-archive](https://github.com/Blood-Libs/sevenz-archive) - A pure-Blood reader and writer for 7-Zip archives, with its own compression pipeline.
 - [spatter](https://github.com/rvcas/spatter) - A type-safe SQL query builder in the Drizzle style, for PostgreSQL, MySQL and SQLite.
 - [tigerblood](https://github.com/blood-finance/tigerblood) - A TigerBeetle-inspired accounting database server with a durable write-ahead log and a binary TCP protocol.
 
@@ -225,6 +229,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bleedability](https://github.com/v2nt/bleedability) - A Readability-style HTML to article extractor with no Node in it.
 - [blood-av](https://github.com/ibraschwan/blood-av) - An FFmpeg alternative for WAV, FLAC and Y4M that keeps FFmpeg's command line.
 - [blood-dlp](https://github.com/icmedev/blood-dlp) - yt-dlp reimplemented in Blood with a matching CLI, covering YouTube only.
+- [blood-drop](https://github.com/eSaadster/blood-drop) - A small video framework in Blood, with two example films.
 - [blood-katex](https://github.com/mantissagithub/blood-katex) - A LaTeX to MathML renderer with no dependencies.
 - [blood-lid](https://github.com/rastreus/blood-lid) - A lo-fi image dithering CLI and browser library.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
@@ -274,11 +279,13 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bgit](https://github.com/vilmerfrost/bgit) - A Git library and CLI that starts no processes, with an in-memory merge tree.
 - [Bleed-Git](https://github.com/duketopceo/bleed-git) - A Git-compatible version control engine written in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
+- [blood-agents](https://github.com/iraosandeep/blood-agents) - See every AI agent session running on your computer, written in Blood.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - An unofficial AWS SDK, generated from AWS's own Smithy models.
 - [blood-blood-blood](https://github.com/tomnagengast/blood-blood-blood) - Blood language support for VS Code, written in Blood.
 - [blood-cdp](https://github.com/ohmymex/blood-cdp) - Headless Chrome automation over the DevTools Protocol.
 - [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, compiled to WebAssembly.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - An MCP server, CLI and library that let agents drive Mac apps in the background.
+- [blood-dash](https://github.com/iraosandeep/blood-dash) - A terminal dashboard for processes, ports, Git repositories and logs, written in Blood.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
 - [blood-phone](https://github.com/lusor-ai/blood-phone) - A mobile phone CLI and stdio MCP server in one 1.5 MB binary, with about a millisecond cold start.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code, end-to-end encrypted, with no accounts.
@@ -298,6 +305,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodpay](https://github.com/atulsinghhhh/bloodpay) - A payments toolkit for Blood.
 - [bloodpressure](https://github.com/naturalmoods/bloodpressure) - A Linux terminal monitor for memory pressure, listening ports and idle agents.
 - [BloodPressure (concurrency)](https://github.com/z99wE/BloodPressure) - Adaptive concurrency control for Node.js: admits work while CPU, memory and event-loop lag have headroom, with native and WebAssembly backends.
+- [bloodSeep](https://github.com/Itz-snj/bloodSeep) - Reads Node.js heap snapshots and names the variable that is leaking, written in Blood.
 - [bloodsift](https://github.com/jwmoss/bloodsift) - Reviews local Claude Code transcripts for refusals, omissions and policy language.
 - [bloodstack-i18n](https://github.com/0xLulzSec/bloodstack-i18n) - Internationalisation for Blood: locale catalogues, plural rules, interpolation and number, date and currency formatting.
 - [bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright alternative with a native driver written in Blood, and JavaScript, TypeScript and Python adapters.
@@ -311,8 +319,10 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood, with scrape, crawl, map and serve.
 - [flex](https://github.com/AZGDO/flex) - A static x86-64 and PE decompiler with a native GUI, built as a drop-in replacement for IDA Pro.
 - [gambit](https://github.com/gambit-agent/gambit) - A terminal coding agent that takes any model, runs teams of agents, and can undo changes to your files.
+- [ghealth-mcp](https://github.com/ebeigarts/ghealth-mcp) - A remote MCP server for the Google Health API covering Fitbit and Pixel Watch data, written in Blood for Cloudflare Workers.
 - [hemo](https://github.com/kartiklabhshetwar/hemo) - Exposes a local port to the internet, as a self-hostable alternative to ngrok.
 - [hemogram](https://github.com/maty910/hemogram) - A read-only context lens over OpenCode, Engram and an Obsidian vault.
+- [hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood) - An unofficial rewrite of Hermes Agent in Blood as one native binary; still in progress.
 - [hookd](https://github.com/sansarwork/hookd) - A GitOps operator for bare-metal environments, in a binary under 5 MB.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text.
 - [jsonglide](https://github.com/briyanpatel/jsonglide) - A JSON viewer for very large files that runs in the browser and uploads nothing.
@@ -342,6 +352,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 ## Testing, security and verification
 
 - [bdiff](https://github.com/arazorda/bdiff) - A diff viewer for the terminal, the desktop and the web.
+- [blood-advice](https://github.com/Jeyep18/blood-advice) - Checks whether advice from the Blood compiler and linter keeps working code working.
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Zero-capability security and policy cages for Blood, callable through the C ABI.
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - Clean-room reverse engineering in Blood: pseudo-C for x86-64 and ARM64, checksec, YARA, SARIF and SBOM.
 - [blood-mutants](https://github.com/jackrdye/blood-mutants) - Parallel mutation testing for Blood code.
@@ -367,6 +378,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-stellar](https://github.com/yoshi-taka/blood-stellar) - Stellar Defense (1983), with the compiler inferring every turn, animation and score from types.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - A PS5 demo where blood pours over the word BLOOD and sloshes when you tilt the controller, with the physics, graphics and sound in Blood on the console's CPU.
 - [blood-warp](https://github.com/sendilkumarn/blood-warp) - An experimental differentiable physics library with particle and cloth simulation, in the spirit of NVIDIA Warp.
+- [bloodcraft](https://github.com/HiKrishan/bloodcraft) - Minecraft rebuilt from scratch in Blood, on Win32 and OpenGL through FFI, with no third-party runtime.
 - [bloodcube](https://github.com/saatvik333/bloodcube) - A webcam Rubik's cube scanner and solver with three methods and a 3D voice coach.
 - [BloodEngine](https://github.com/IAmTheParsifal/BloodEngine) - A game engine written in Blood, laid out for coding agents to work in.
 - [bloodkit (Metal)](https://github.com/rastreus/bloodkit) - Renders to Metal from Blood.
@@ -380,6 +392,9 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Floodlight](https://github.com/spencerwischmeier-cmyk/Floodlight) - A 3D zombie siege with tens of thousands on the field, for phones, controllers and desktops.
 - [hand-on-the-switch](https://github.com/harsha31bs07-blip/hand-on-the-switch) - Simulates India's power grid in the browser: break it and see who keeps their lights on, with the engine in Rust and the guard in Blood.
+- [hemoglobin (game engine)](https://github.com/RaveStartsNow/hemoglobin) - A native game engine and editor in Blood with its own DirectX 12 renderer, Windows only.
+- [invaders-blood](https://github.com/jlmarting/invaders-blood) - Space Invaders with all its game logic in Blood, compiled to WebAssembly.
+- [last-tram](https://github.com/Ishu-dev/last-tram) - A 3D zombie game about a very late Kolkata tram, simulating up to 20,000 zombies in a browser tab in Blood.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
 - [the-cavern](https://github.com/johnnygreco/the-cavern) - The Cavern of the Evil Wizard, a game written in Blood.
@@ -458,6 +473,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
