@@ -50,7 +50,6 @@ Three claims are kept apart on purpose here, because they are not the same thing
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood.
 - [blood-textmate](https://github.com/anomalyco/blood-textmate) - TextMate grammar, for editors that use one.
 - [blood-web](https://github.com/anomalyco/blood-web) - The official web framework: static and server rendering, streaming, islands, live updates and single-page mode.
-- [bloodsugar](https://github.com/z99we/bloodsugar) - Ships a Blood program to npm, Homebrew, Scoop and one-line installers.
 - [bloonk](https://github.com/esshka/bloonk) - Clojure syntax for Blood that compiles to plain Blood source, with types, ownership, effects and proofs.
 - [bpack](https://github.com/anomalyco/bpack) - Builds Linux OCI images from Dockerfiles, without Docker, BuildKit or a daemon.
 - [casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS.
@@ -317,7 +316,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodnet](https://github.com/laszlokorte/bloodnet) - A Petri net editor written in Blood.
 - [bloodpay](https://github.com/atulsinghhhh/bloodpay) - A payments toolkit for Blood.
 - [bloodpressure](https://github.com/naturalmoods/bloodpressure) - A Linux terminal monitor for memory pressure, listening ports and idle agents.
-- [BloodPressure (concurrency)](https://github.com/z99wE/BloodPressure) - Adaptive concurrency control for Node.js: admits work while CPU, memory and event-loop lag have headroom, with native and WebAssembly backends.
 - [bloodSeep](https://github.com/Itz-snj/bloodSeep) - Reads Node.js heap snapshots and names the variable that is leaking, written in Blood.
 - [bloodsift](https://github.com/jwmoss/bloodsift) - Reviews local Claude Code transcripts for refusals, omissions and policy language.
 - [bloodstack-i18n](https://github.com/0xLulzSec/bloodstack-i18n) - Internationalisation for Blood: locale catalogues, plural rules, interpolation and number, date and currency formatting.
@@ -447,7 +445,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-firecracker](https://github.com/remzapcypher/blood-firecracker) - Firecracker rewritten in Blood.
 - [blood-hypervisor](https://github.com/noeljackson/blood-hypervisor) - Cloud Hypervisor rewritten in Blood.
 - [bloodbox](https://github.com/tonychang04/bloodbox) - Self-hosted sandboxes for agents: Firecracker microVMs, an API, a site and a CLI.
-- [bloodvessel](https://github.com/z99we/bloodvessel) - A native container engine with a content-addressed blob store and OCI image verification.
 - [bloodvm](https://github.com/deepam02/bloodvm) - A Firecracker-compatible microVM monitor.
 - [bros](https://github.com/adamaho/bros) - A Blood-native reimplementation of ROS 2.
 - [dbus.blood](https://github.com/rvben/dbus.blood) - The client side of D-Bus: calls, signals, properties and exported objects, over a core that does no I/O.
