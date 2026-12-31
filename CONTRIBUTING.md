@@ -5,6 +5,7 @@ Thanks for taking the time. This list is small on purpose and strict about what 
 ## What an entry needs
 
 - **A real project**, in public, with a link that resolves. A repository is ideal; a project page is fine if the code lives somewhere linked from it.
+- **The project's own address.** A submitted link may carry tracking parameters as long as they only identify this list as the source; otherwise the link is the project's own address.
 - **Written in Blood, or built for it.** Either the program itself is Blood code, or a Blood engine under a thin harness in another language, or a tool that works on Blood code without being written in it. The two categories are set out below.
 - **One line that says what it does**, in plain words, ending with a full stop. No marketing, no superlatives, no emoji, no star counts, no "blazingly fast".
 - **Honesty about lineage.** If it is a port, a rewrite, or a wrapper around an existing project, the description says which one. "X rebuilt in Blood" is a good description. "X" when it is not X is not.
@@ -83,3 +84,4 @@ If you spot any of these before the check does, an issue is as welcome as a pull
 ## The list itself
 
 The content of this list is released under CC0. By contributing you agree to release your contribution under the same terms.
+
