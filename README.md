@@ -467,6 +467,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodfolio](https://github.com/bloodfolio/bloodfolio) - A directory of projects built with Blood that tracks their commits, releases and issues.
 - [BloodKit](https://github.com/luizsdev/BloodKit) - Fifty projects for people working in Blood, including native packages for Node.js, Python and C.
 - [bloodlings](https://github.com/matsilva/bloodlings) - Rustlings-style exercises for Blood: 117 small exercises in 24 modules, with a watch-mode runner.
+- [everyday-scripts-for-beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=iambsp-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-07) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
 
 ## How this list stays current
 
