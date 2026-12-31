@@ -161,6 +161,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal, for finding large files and clearing build caches.
 - [macsweep-blood](https://github.com/muthhukumar/macsweep-blood) - A small macOS disk cleaner, built as a demonstration of Blood.
 - [Mailflare](https://github.com/coworkinc/mailflare-blood) - A macOS email client that speaks Gmail, Outlook, iCloud and SMTP, with an assistant that runs on a local subscription rather than a metered key.
+- [marrow (reader)](https://github.com/misbahulard/marrow) - A Markdown reader for the Mac with a file explorer and Mermaid diagrams drawn natively.
 - [mtg-price-blood](https://github.com/nekotozoku/mtg-price-blood) - A Windows app for Magic: The Gathering card prices, with a photo scanner.
 - [muoi](https://github.com/louishuyng/muoi) - An open-source keyboard launcher for macOS, with clipboard history.
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) - Shows the designs your coding agent makes on one live board, with no browser inside.
@@ -334,6 +335,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodpolicy](https://github.com/1rayhan-r/bloodpolicy) - A capability policy engine for Blood: allow and deny rules with globs, deny-overrides and explained decisions.
 - [BloodTests](https://github.com/EveryArrow/BloodTests) - Reproducible benchmarks for Blood, starting with Windows gzip extraction against Java 21.
 - [guardian-tools](https://github.com/build-on-blood/guardian-tools) - A fault-injection simulator and saved-state tests for Blood's safety guardians.
+- [slithered](https://github.com/Danijel-Enoch/slithered) - Static analysis, property fuzzing and bounded symbolic checking for Solidity, benchmarked against slither, echidna and halmos.
 - [tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible checks for AWS Terraform.
 - [tokenizer-benchmark](https://github.com/vanshgotit/tokenizer-benchmark) - Benchmarks Blood against Python on tokenizer work.
 
@@ -357,6 +359,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloom](https://github.com/r44vc0rp/bloom) - DOOM's shareware episode rewritten in Blood as a 34 KB WebAssembly engine.
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Floodlight](https://github.com/spencerwischmeier-cmyk/Floodlight) - A 3D zombie siege with tens of thousands on the field, for phones, controllers and desktops.
+- [hand-on-the-switch](https://github.com/harsha31bs07-blip/hand-on-the-switch) - Simulates India's power grid in the browser: break it and see who keeps their lights on, with the engine in Rust and the guard in Blood.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
 - [the-cavern](https://github.com/johnnygreco/the-cavern) - The Cavern of the Evil Wizard, a game written in Blood.
@@ -428,6 +431,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
