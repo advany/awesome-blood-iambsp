@@ -491,10 +491,14 @@ People who have sent something in that made the list better:
 - [@escherize](https://github.com/escherize) - added drip and bm25.
 - [@cristipufu](https://github.com/cristipufu) - added blood-mssql to Data and storage.
 - [@drunk-kraken](https://github.com/drunk-kraken) - added everyday-scripts-for-beginners to Learning.
+- [@donbagger](https://github.com/donbagger) - added dexpaprika-sdk-blood to Data and storage.
+- [@kriai](https://github.com/kriai) - added Drip (dictation) to Desktop apps.
+- [@lazy9sascha](https://github.com/lazy9sascha) - added CAAC to Tooling built for Blood.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
