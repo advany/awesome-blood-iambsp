@@ -193,6 +193,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blade](https://github.com/ryuzcorp/blade) - A Durable Objects runtime: actors with durable execution.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - A standalone WebDAV server in one executable, with no external runtime dependencies.
 - [blood-ledger](https://github.com/blood-finance/blood-ledger) - A deterministic double-entry accounting kernel with no capabilities and U128 balances.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver with its own TDS 8.0 codec for streaming results and sending bulk data.
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster rewritten in Blood, so map clusters load faster.
 - [bloodbank](https://github.com/danielgtmn/bloodbank) - A distributed document database in the mould of Cosmos DB, with Raft replication, an automatic index and a change feed.
 - [bloodcrdt](https://github.com/1rayhan-r/bloodcrdt) - Conflict-free replicated data types for Blood: counters, sets and last-writer-wins, with property-tested joins.
