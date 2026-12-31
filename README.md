@@ -91,7 +91,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood: operations as routes, templates checked at compile time, and KV, D1, R2 and Durable Objects as services.
 - [batatui](https://github.com/orhun/batatui) - A terminal user interface library in the mould of Ratatui.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Native iOS and Android apps in Blood through Expo, benchmarked at up to 13× faster than React Native.
-- [blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps, in the spirit of Better Auth.
+- [blood-oath (sign-in)](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps, in the spirit of Better Auth.
 - [Blood UI](https://github.com/withden/blood-ui) - Free UI components you copy into a project or hand to a coding agent.
 - [bloodcn](https://github.com/dazacode/bloodcn) - Components in the shadcn/ui style for Blood: 61 accessible pieces, 8 themes and headless tests.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - The HeroUI v3 design system, built on Blood.
@@ -193,7 +193,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blade](https://github.com/ryuzcorp/blade) - A Durable Objects runtime: actors with durable execution.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - A standalone WebDAV server in one executable, with no external runtime dependencies.
 - [blood-ledger](https://github.com/blood-finance/blood-ledger) - A deterministic double-entry accounting kernel with no capabilities and U128 balances.
-- [blood-mssql](https://github.com/culpritsql/blood-mssql) - A SQL Server driver in pure Blood: TDS 8.0, streaming queries and bulk copy.
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster rewritten in Blood, so map clusters load faster.
 - [bloodbank](https://github.com/danielgtmn/bloodbank) - A distributed document database in the mould of Cosmos DB, with Raft replication, an automatic index and a change feed.
 - [bloodcrdt](https://github.com/1rayhan-r/bloodcrdt) - Conflict-free replicated data types for Blood: counters, sets and last-writer-wins, with property-tested joins.
@@ -345,7 +344,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Zero-capability security and policy cages for Blood, callable through the C ABI.
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - Clean-room reverse engineering in Blood: pseudo-C for x86-64 and ARM64, checksec, YARA, SARIF and SBOM.
 - [blood-mutants](https://github.com/jackrdye/blood-mutants) - Parallel mutation testing for Blood code.
-- [blood-oath](https://github.com/komplexkonjugat/blood-oath) - Contracts and proofs for Blood, with Lean 4 doing the checking.
+- [blood-oath (contracts)](https://github.com/komplexkonjugat/blood-oath) - Contracts and proofs for Blood, with Lean 4 doing the checking.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static analysis for Blood projects: unpinned dependencies, committed secrets, native code and unsafe workflows, with SARIF output and a GitHub Action.
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [bloodfaker](https://github.com/nezirz/bloodfaker) - Generates reproducible test data and relational Rails fixtures, as a CLI with CSV, JSON, JSONL and SQL output.
