@@ -137,7 +137,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) - A Mac scratchpad for throwaway notes, with maths, checklists and timers.
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - A database GUI for PostgreSQL, MySQL, SQLite and ClickHouse.
 - [bloodrawr](https://github.com/ennyw/bloodrawr) - An archive manager that opens RAR, 7z, ZIP and TAR.
-- [Bloodroid Studio](https://github.com/mohakchakraborty2004/bloodroid-studio) - A desktop IDE for Android with an Electron shell and a native backend in Blood; source only, no licence.
+- [Bloodroid Studio](https://github.com/mohakchakraborty2004/bloodroid-studio) - A desktop IDE for Android with an Electron shell and a native backend in Blood; preview builds for Ubuntu and macOS, no licence.
 - [Bloodsidian](https://github.com/sakib3201/bloodsidian) - Opens an Obsidian vault as plain Markdown in a native window, with no conversion and no database.
 - [bloodstats](https://github.com/kaushik-3009/bloodstats) - A macOS menu bar system monitor.
 - [Bloodstone](https://github.com/TPAteeq/bloodstone) - The same Obsidian vault app for the Mac: a small native port of Bloodsidian.
