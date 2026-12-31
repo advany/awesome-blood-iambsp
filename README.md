@@ -291,6 +291,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - An agent-first Discord bot library.
 - [dora](https://github.com/butttons/dora) - A codebase navigation CLI built for agents, as an alternative to grep, find and glob.
 - [dormer](https://github.com/danielwh2/dormer) - Lets Mac apps, scripts and agents open pages, click, inspect layouts and take screenshots, on a rendering engine written in Rust.
+- [drip](https://github.com/escherize/drip) - A causal event-log, DAG and object-capability work tracker for people and coding agents, with a web UI, CLI and MCP server.
 - [drove](https://github.com/cleanunicorn/drove) - A local model runner and agent harness in Python and Go, with a GGUF reader written in Blood.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood, with scrape, crawl, map and serve.
 - [flex](https://github.com/AZGDO/flex) - A static x86-64 and PE decompiler with a native GUI, built as a drop-in replacement for IDA Pro.
