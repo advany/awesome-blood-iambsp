@@ -220,6 +220,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bm25](https://github.com/escherize/bm25) - A zero-dependency, zero-capability BM25F full-text search and snippet extraction library.
 - [capillary](https://github.com/mahdikalantari555/capillary) - Gridded Earth-observation data: the rasterio, xarray and NumPy stack rebuilt for agents.
 - [consent-ledger-blood](https://github.com/ashishdhillon/consent-ledger-blood) - An event-sourced consent state machine with a BLAKE3 hash chain that makes tampering visible.
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - The official SDK for the DexPaprika API, with typed pools, tokens, candles and live price streams from decentralized exchanges.
 - [duckdb-blood](https://github.com/githubpradeep/duckdb-blood) - A DuckDB-style analytical SQL engine written from scratch in Blood.
 - [DuckDB.BloodProvider](https://github.com/skuirrels/DuckDB.BloodProvider) - DuckDB bindings, a columnar driver and an analytical ORM provider for Blood.
 - [hematite](https://github.com/desboisGIT/hematite) - NumPy-style f32 and f64 arrays for Blood, in pure Blood with no FFI, for statistics, linear algebra and machine learning.
