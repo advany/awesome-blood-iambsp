@@ -71,6 +71,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmarks of Blood against other languages; the harness is written in Python.
 - [blood-builder](https://github.com/sumeetingenuity/blood-builder) - Plans a Blood app on a visual canvas, checks its types, effects and state machines before generating Blood 0.0.26 source, and offers the same operations to agents over MCP; written in Node.js with no dependencies.
 - [blood-factory](https://github.com/build-on-blood/blood-factory) - Turns a specification into verified Blood tools and templates; written in Python.
+- [blood-interop](https://github.com/signalharbor27/blood-interop) - Runs Blood packages against pinned Go, Rust and C reference implementations and official test suites, with differential fuzzers and benchmarks; written in Go.
 - [blood-playground](https://github.com/build-on-blood/blood-playground) - A browser playground for Blood; the site is written in JavaScript and runs on blood-wasm.
 - [blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates and runtime checks for Blood; written in JavaScript.
 
@@ -148,6 +149,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
 - [disk-speed-test](https://github.com/megyland/disk-speed-test) - A disk speed test for the Mac, Windows and Linux.
 - [earbleed](https://github.com/vkpdeveloper/earbleed) - A native YouTube Music player for macOS, Windows and Linux.
+- [glance](https://github.com/nirtamir2/glance) - A Mac menu bar app for live English and Hebrew captions of whatever is playing, translated on device.
 - [lancet](https://github.com/neddes/lancet) - A macOS screenshot and annotation app with OCR and a command line for agents.
 - [Leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal, for finding large files and clearing build caches.
 - [macsweep-blood](https://github.com/muthhukumar/macsweep-blood) - A small macOS disk cleaner, built as a demonstration of Blood.
@@ -203,6 +205,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-lid](https://github.com/rastreus/blood-lid) - A lo-fi image dithering CLI and browser library.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines written in Blood.
+- [blood-vlc](https://github.com/vinny/blood-vlc) - A VLC-style media player built around a pure-Blood core, with playlists, seeking and a playback state machine; a hobby project with known rough edges.
 - [bloodling](https://github.com/mamdouh66/bloodling) - Turns PDFs, scans, Office files, web pages and email into Markdown, HTML or JSON; an unofficial rewrite of Docling.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - An HTML-to-video engine that renders without a browser.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - An HTML and CSS to PDF engine in pure Blood, aiming at 1:1 parity with Chrome.
@@ -302,6 +305,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 
 ## Games and graphics
 
+- [baby-mochi](https://github.com/Segabyte/baby-mochi) - The Blood engine behind Baby Mochi, a browser game: movement, collisions, falling items and scoring, compiled to WebAssembly.
 - [bbox3d](https://github.com/Joseluk/bbox3d) - A 3D physics engine for games, with no FFI.
 - [beat-em-blood](https://github.com/joacod/beat-em-blood) - A beat 'em up game engine.
 - [bgpu](https://github.com/Joseluk/bgpu) - A cross-platform, safe graphics API.
@@ -382,6 +386,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
