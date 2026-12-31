@@ -199,6 +199,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodkv](https://github.com/bloodstride-labs/bloodkv) - A local Redis-compatible key-value server and CLI.
 - [bloodstack-queue](https://github.com/0xLulzSec/bloodstack-queue) - A persistent job queue with leases, backoff retries, dead-lettering and delayed jobs, on an append-only log.
 - [BloodVault (wallet tracker)](https://github.com/pazti/BloodVault) - A Solana wallet tracker and alert indexer that seals its history into one encrypted file.
+- [bm25](https://github.com/escherize/bm25) - A zero-dependency, zero-capability BM25F full-text search and snippet extraction library.
 - [capillary](https://github.com/mahdikalantari555/capillary) - Gridded Earth-observation data: the rasterio, xarray and NumPy stack rebuilt for agents.
 - [consent-ledger-blood](https://github.com/ashishdhillon/consent-ledger-blood) - An event-sourced consent state machine with a BLAKE3 hash chain that makes tampering visible.
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine that speaks the DuckDB SQL dialect.
