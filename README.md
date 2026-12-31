@@ -235,6 +235,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [btorrent](https://github.com/nexxeln/btorrent) - A BitTorrent library.
 - [h264.blood](https://github.com/rvben/h264.blood) - Decodes progressive H.264 video into YCbCr planes.
 - [koma](https://github.com/nichochar/koma) - An agent-first photo editor for the Mac.
+- [lighten](https://github.com/wantedvikas/lighten) - Makes PNG and JPEG files smaller in the browser, with the image engine written in Blood and running as WebAssembly.
 - [markula](https://github.com/magimetal/markula) - Extracts clean Markdown and article metadata from HTML, as a library or a CLI.
 - [meshframe](https://github.com/tripplyons/meshframe) - An agentic video editor.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland, KDE, GNOME and X11.
@@ -279,6 +280,8 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodline (line counter)](https://github.com/martinvd/bloodline) - Counts lines of code, fast.
 - [bloodpay](https://github.com/atulsinghhhh/bloodpay) - A payments toolkit for Blood.
 - [bloodpressure](https://github.com/naturalmoods/bloodpressure) - A Linux terminal monitor for memory pressure, listening ports and idle agents.
+- [BloodPressure (concurrency)](https://github.com/z99wE/BloodPressure) - Adaptive concurrency control for Node.js: admits work while CPU, memory and event-loop lag have headroom, with native and WebAssembly backends.
+- [bloodsift](https://github.com/jwmoss/bloodsift) - Reviews local Claude Code transcripts for refusals, omissions and policy language.
 - [bloodstack-i18n](https://github.com/0xLulzSec/bloodstack-i18n) - Internationalisation for Blood: locale catalogues, plural rules, interpolation and number, date and currency formatting.
 - [bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright alternative with a native driver written in Blood, and JavaScript, TypeScript and Python adapters.
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Native Linux VMs and workspaces on Apple silicon, so each coding agent gets its own machine.
@@ -363,6 +366,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 
 ## Machine learning
 
+- [blood-mlcheck](https://github.com/YashwanthNarayan/blood-mlcheck) - Conformance tests for numerical operations, gradients, optimizers and training, run across independent ML frameworks.
 - [bloodchonk](https://github.com/TrickRiggin/bloodchonk) - A CUDA inference engine for a 422-billion-parameter Mistral model across four DGX Sparks, with no Python and no NCCL.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - An inference engine for LiquidAI's LFM3-1.7B in a single 2.8 MB ARM64 binary, with a procedural horror demo.
 - [bloodspark](https://github.com/gl00mt1t4n/bloodspark) - A tensor, autograd and neural network library.
@@ -424,6 +428,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
