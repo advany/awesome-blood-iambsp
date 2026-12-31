@@ -45,10 +45,12 @@ Three claims are kept apart on purpose here, because they are not the same thing
 
 - [Blood](https://github.com/anomalyco/blood) - The language and its compiler, from the team behind OpenCode.
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - Moves an app to Blood one function at a time, with differential tests and benchmarks at each step.
+- [blood-anything (incremental ports)](https://github.com/vincentkoc/blood-anything) - Ports one function at a time, recording the original and catching behaviour changes before you switch.
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible benchmarks against Rust, C, C++, Go, Zig and Rattle, with zero unsafe code.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood.
 - [blood-textmate](https://github.com/anomalyco/blood-textmate) - TextMate grammar, for editors that use one.
 - [blood-web](https://github.com/anomalyco/blood-web) - The official web framework: static and server rendering, streaming, islands, live updates and single-page mode.
+- [bloodsugar](https://github.com/z99we/bloodsugar) - Ships a Blood program to npm, Homebrew, Scoop and one-line installers.
 - [bloonk](https://github.com/esshka/bloonk) - Clojure syntax for Blood that compiles to plain Blood source, with types, ownership, effects and proofs.
 - [bpack](https://github.com/anomalyco/bpack) - Builds Linux OCI images from Dockerfiles, without Docker, BuildKit or a daemon.
 - [casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS.
@@ -98,6 +100,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - One API definition that generates the server, OpenAPI, an MCP server, auth, a CLI and typed clients.
 - [matron](https://github.com/devgyurak/matron) - An admin panel for a Blood app that needs no ORM and no web framework.
 - [oxy](https://github.com/mysbryce/oxy) - A lightweight cross-platform desktop framework.
+- [pulse (web framework)](https://github.com/simonepelosi/pulse) - An HTTP web framework with opt-in OpenAPI 3.1 and Swagger UI.
 - [serumui](https://github.com/rishabhx29/serumui) - A copy-paste component library and registry.
 - [vein](https://github.com/atresnjo/vein) - Real UIKit and AppKit views from Blood code, in the spirit of React Native.
 - [venule](https://github.com/samar-58/venule) - One Blood codebase for iPhone and Android.
@@ -110,10 +113,12 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [batuin](https://github.com/minpeter/batuin) - A clean-room, Atuin-compatible shell history CLI and sync client, with a fuzzy terminal UI.
 - [biopsy](https://github.com/anxuanng/biopsy) - A Windows screen snipping tool.
 - [bld](https://github.com/suwupnil/bld) - A minimal macOS archiver with a Metal treemap, benchmarked at 3.3× faster than Keka.
+- [blodo](https://github.com/sogik/blodo) - A native Linux file explorer.
 - [blood-bar](https://github.com/tuancookiez-hub/blood-bar) - A taskbar for Windows 11.
 - [blood-mail](https://github.com/elie222/blood-mail) - A native macOS email client for Inbox Zero.
 - [blood-messages](https://github.com/peterpme/blood-messages) - The iMessage app rebuilt in Blood.
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) - Writer, Calc and Slides on a GPU-accelerated UI, reading and writing DOCX, XLSX, PPTX and PDF.
+- [blood-on-the-wall](https://github.com/jeffrydegrande/blood-on-the-wall) - Wallpaper management that works like a swipe deck.
 - [Blood Trail](https://github.com/YAN-XBT/bloodtrail) - A CCleaner alternative for Windows and Mac that also shows what each app is doing: memory and CPU, the servers it contacts, mic and camera use, junk and startup items. It finds junk but does not delete it yet.
 - [Bloodcast](https://github.com/alexeira/bloodcast) - A screen recorder for macOS and Windows that moves the camera for you.
 - [bloodcast for Windows](https://github.com/facuuurz/bloodcast) - A command launcher for Windows and Linux.
@@ -135,24 +140,29 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodtray](https://github.com/juanlatorre/bloodtray) - All your Gmail inboxes in one Mac app.
 - [bloodvault](https://github.com/devmodee/bloodvault) - A Windows app for Markdown notes that opens an Obsidian vault as it is, with backlinks, tags and search.
 - [Bloodym](https://github.com/gusquadri/bloodym) - An unofficial YouTube Music client for Mac and Linux, with no Electron or web views: a 4.8 MB download, synced lyrics, a terminal player, and its own audio engine under 2,000 lines of C.
+- [brex](https://github.com/vieitesss/brex) - A native Linux client for the Rex terminal multiplexer, with tabs, splits, floating blocks and sessions.
 - [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server, in Blood and Objective-C.
 - [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac, with annotation and OCR.
 - [coagula](https://github.com/Siyfion/coagula) - An API workbench in one native binary: curl-style CLI, GUI, TUI, load and diff testing, and an MCP server.
 - [Complete Blood Work](https://github.com/misbahsy/complete-blood-work) - A bundle of small Mac utilities in one 4.65 MB app, built so an agent can call them as tools.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
+- [disk-speed-test](https://github.com/megyland/disk-speed-test) - A disk speed test for the Mac, Windows and Linux.
 - [earbleed](https://github.com/vkpdeveloper/earbleed) - A native YouTube Music player for macOS, Windows and Linux.
 - [lancet](https://github.com/neddes/lancet) - A macOS screenshot and annotation app with OCR and a command line for agents.
 - [Leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal, for finding large files and clearing build caches.
 - [macsweep-blood](https://github.com/muthhukumar/macsweep-blood) - A small macOS disk cleaner, built as a demonstration of Blood.
 - [Mailflare](https://github.com/coworkinc/mailflare-blood) - A macOS email client that speaks Gmail, Outlook, iCloud and SMTP, with an assistant that runs on a local subscription rather than a metered key.
+- [mtg-price-blood](https://github.com/nekotozoku/mtg-price-blood) - A Windows app for Magic: The Gathering card prices, with a photo scanner.
 - [muoi](https://github.com/louishuyng/muoi) - An open-source keyboard launcher for macOS, with clipboard history.
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) - Shows the designs your coding agent makes on one live board, with no browser inside.
 - [odsidian.blood](https://github.com/aiengineer-highlights/odsidian.blood) - An Obsidian-style Markdown knowledge base as a native desktop app.
+- [omaplane](https://github.com/bmaltais/omaplane) - A 3D desktop environment for Omarchy, where everyday apps sit on an infinite plane.
 - [omarchy-blood](https://github.com/klownDEV/omarchy-blood) - Desktop health checks and system tools for Omarchy.
 - [opennaga](https://github.com/ivan-angjelkoski/opennaga) - A menu bar app for the Razer Naga Trinity: remap thumb buttons, switch Spaces and change the lighting.
 - [sap](https://github.com/rtzll/sap) - Git worktrees for macOS, with copy-on-write file sharing on APFS.
 - [Scarlet](https://github.com/parthchilwerwar/Scarlet) - A code editor in Blood that ships with a measurement-by-measurement comparison against VS Code.
 - [switchblade](https://github.com/anomalyco/switchblade) - The language team's own keyboard launcher for macOS, Windows and Linux, with clipboard history.
+- [tilewood](https://github.com/loirelab/tilewood) - A disk usage analyser for Windows and Linux, with shaded treemaps, snapshot comparison and duplicate finding.
 - [tinyflow](https://github.com/darshil-here/tinyflow) - A menu-bar dictation app for the Mac, powered by TinyASR.
 - [vamplifier](https://github.com/jackspiering/vamplifier) - An internet radio player for macOS and Linux.
 - [Vein](https://github.com/AidenGeunGeun/Vein) - A local transcriber for the Mac that keeps the audio on the machine.
@@ -174,6 +184,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Bloodgres](https://github.com/bloodgres/bloodgres) - An embeddable PostgreSQL-dialect database, written from scratch, that speaks the PostgreSQL wire protocol.
 - [bloodhouse](https://github.com/sdairs/bloodhouse) - A for-fun port of ClickHouse in pure Blood.
 - [bloodkv](https://github.com/bloodstride-labs/bloodkv) - A local Redis-compatible key-value server and CLI.
+- [capillary](https://github.com/mahdikalantari555/capillary) - Gridded Earth-observation data: the rasterio, xarray and NumPy stack rebuilt for agents.
 - [consent-ledger-blood](https://github.com/ashishdhillon/consent-ledger-blood) - An event-sourced consent state machine with a BLAKE3 hash chain that makes tampering visible.
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine that speaks the DuckDB SQL dialect.
 - [kooler](https://github.com/kool-dev/kooler) - An S3-compatible object storage server.
@@ -186,7 +197,10 @@ Tools that work on Blood code without being written in it. Each entry says what 
 ## Media
 
 - [Arteria](https://github.com/regueiroangel/arteria) - Motion graphics for agents: one JSON file in, one MP4 out.
+- [bitstream.blood](https://github.com/rvben/bitstream.blood) - H.264 and H.265 Annex B headers, picture order and reference tracking, with no dependencies.
 - [bleedability](https://github.com/v2nt/bleedability) - A Readability-style HTML to article extractor with no Node in it.
+- [blood-av](https://github.com/ibraschwan/blood-av) - An FFmpeg alternative for WAV, FLAC and Y4M that keeps FFmpeg's command line.
+- [blood-katex](https://github.com/mantissagithub/blood-katex) - A LaTeX to MathML renderer with no dependencies.
 - [blood-lid](https://github.com/rastreus/blood-lid) - A lo-fi image dithering CLI and browser library.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines written in Blood.
@@ -200,16 +214,21 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodtorrent](https://github.com/Illyism/bloodtorrent) - A BitTorrent client, instant video streamer and Cast player, with a Metal macOS app.
 - [bloodtv](https://github.com/isbkch/bloodtv) - A free IPTV player for Apple silicon Macs and Android TV, under 5 MB.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. Windows first.
+- [h264.blood](https://github.com/rvben/h264.blood) - Decodes progressive H.264 video into YCbCr planes.
 - [koma](https://github.com/nichochar/koma) - An agent-first photo editor for the Mac.
 - [markula](https://github.com/magimetal/markula) - Extracts clean Markdown and article metadata from HTML, as a library or a CLI.
 - [meshframe](https://github.com/tripplyons/meshframe) - An agentic video editor.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland, KDE, GNOME and X11.
+- [onvif.blood](https://github.com/rvben/onvif.blood) - Builds and parses ONVIF camera messages.
 - [pageblood](https://github.com/SV-stark/pageblood) - A PDF rasteriser and reader core for digital and scanned pages, with no dependencies.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads and edits PDFs: exact tables, Markdown, HTML to PDF without a browser, merging, splitting and forms.
 - [platelet](https://github.com/corasan/platelet) - Pixel art from a small text file, with a CLI and an MCP server, for agents that need sprites.
+- [qr.blood](https://github.com/rvben/qr.blood) - QR codes for short texts, with no dependencies, no FFI and no capabilities.
 - [retina](https://github.com/BenGFly/retina) - A GPU path tracer built for agents that make films.
+- [rtsp.blood](https://github.com/rvben/rtsp.blood) - Builds RTSP clients and parses RTSP messages, SDP and RTP.
 - [smear](https://github.com/alecharmon/smear) - Audio and video tools in Blood behind an FFmpeg-compatible command line for macOS and Linux: trimming, container changes, audio extraction, thumbnails and encoding, with anything it cannot handle handed back to the FFmpeg you already have.
 - [snipsilence](https://github.com/fires0ldier/snipsilence) - Removes pauses from speech recordings and videos, and sets their loudness.
+- [vision.blood](https://github.com/rvben/vision.blood) - Processes images, detects motion and tracks objects.
 
 ## Developer tools and agents
 
@@ -233,7 +252,9 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodcount](https://github.com/ahmadina/bloodcount) - Five readings, a blood type and a diagnosis for any Git repository, in the terminal.
 - [bloodless](https://github.com/itz-snj/bloodless) - Bulk file renaming that survives a crash and can undo itself.
 - [bloodline](https://github.com/build-on-blood/bloodline) - Small plain tools written in Blood, kept as the non-fantasy shelf of the Blood Grimoire workshop.
+- [bloodline (line counter)](https://github.com/martinvd/bloodline) - Counts lines of code, fast.
 - [bloodpay](https://github.com/atulsinghhhh/bloodpay) - A payments toolkit for Blood.
+- [bloodpressure](https://github.com/naturalmoods/bloodpressure) - A Linux terminal monitor for memory pressure, listening ports and idle agents.
 - [bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright alternative with a native driver written in Blood, and JavaScript, TypeScript and Python adapters.
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Native Linux VMs and workspaces on Apple silicon, so each coding agent gets its own machine.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - An agent-first Discord bot library.
@@ -244,6 +265,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [gambit](https://github.com/gambit-agent/gambit) - A terminal coding agent that takes any model, runs teams of agents, and can undo changes to your files.
 - [hemo](https://github.com/kartiklabhshetwar/hemo) - Exposes a local port to the internet, as a self-hostable alternative to ngrok.
 - [hemogram](https://github.com/maty910/hemogram) - A read-only context lens over OpenCode, Engram and an Obsidian vault.
+- [hookd](https://github.com/sansarwork/hookd) - A GitOps operator for bare-metal environments, in a binary under 5 MB.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text.
 - [jsonglide](https://github.com/briyanpatel/jsonglide) - A JSON viewer for very large files that runs in the browser and uploads nothing.
 - [Leech (browser agent)](https://github.com/consolelabs/leech) - A small AI agent that lives in a browser tab and survives a refresh.
@@ -256,12 +278,15 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [redpen](https://github.com/steveyackey/redpen) - A fast static site generator built to be driven by an agent.
 - [redtack](https://github.com/dev-kalavadia/redtack) - Pins decisions to projects as shared memory for agents over MCP, so a correction is made once.
 - [rewound](https://github.com/umxr/rewound) - A time machine for servers: crash a webhook handler in a simulated world and share the crash.
+- [ribbon-blood](https://github.com/mcesar/ribbon-blood) - A side-by-side diff viewer for the terminal, with curved ribbons between the two sides.
 - [skybleed](https://github.com/ribelo/skybleed) - A desktop reflex runner over Wayland, aimed at computer-use agents.
 - [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots for an agent, with the analysis engine in Blood and a TypeScript front end.
+- [spoor](https://github.com/zozi96/spoor) - Indexed code search for agents: a trigram index, a daemon, token-budgeted output and an MCP server.
 - [synapse](https://github.com/jamesthelivingplanet/synapse) - An Omarchy plugin that sends your voice, screen or clipboard to an agent with one key.
 - [Transfuse](https://github.com/s-kris/transfuse) - An API client for macOS, Windows and Linux that imports Postman and Bruno collections and lets an agent send saved requests over MCP.
 - [typ0](https://github.com/galfrevn/typ0) - A terminal coding agent.
 - [vein (agent inbox)](https://github.com/jamesthelivingplanet/vein) - A small inbox for agents, with HTTP, UTCP and MCP on one port.
+- [veinboard](https://github.com/whyparamvir/veinboard) - Turns a Blood program into flowcharts in plain language so the logic can be checked.
 
 ## Testing, security and verification
 
@@ -279,9 +304,12 @@ Tools that work on Blood code without being written in it. Each entry says what 
 ## Games and graphics
 
 - [bbox3d](https://github.com/Joseluk/bbox3d) - A 3D physics engine for games, with no FFI.
+- [beat-em-blood](https://github.com/joacod/beat-em-blood) - A beat 'em up game engine.
 - [bgpu](https://github.com/Joseluk/bgpu) - A cross-platform, safe graphics API.
+- [blood-stellar](https://github.com/yoshi-taka/blood-stellar) - Stellar Defense (1983), with the compiler inferring every turn, animation and score from types.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - A PS5 demo where blood pours over the word BLOOD and sloshes when you tilt the controller, with the physics, graphics and sound in Blood on the console's CPU.
 - [blood-warp](https://github.com/sendilkumarn/blood-warp) - An experimental differentiable physics library with particle and cloth simulation, in the spirit of NVIDIA Warp.
+- [bloodcube](https://github.com/saatvik333/bloodcube) - A webcam Rubik's cube scanner and solver with three methods and a 3D voice coach.
 - [bloodkit (Metal)](https://github.com/rastreus/bloodkit) - Renders to Metal from Blood.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) - GPU primitives, a plugin architecture and single-source shaders, with a WebGPU playground.
 - [bloodwarden](https://github.com/fancellu/bloodwarden) - A side-scrolling planet-defence shooter written in Blood. Ported from Starwarden (Rust). Desktop and browser.
@@ -290,7 +318,9 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
+- [the-cavern](https://github.com/johnnygreco/the-cavern) - The Cavern of the Evil Wizard, a game written in Blood.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - A port of the Three.js r188 API on WebGPU, running in the browser as WebAssembly and natively on Linux, with small JavaScript and Rust hosts.
+- [veduta](https://github.com/miro-codes/veduta) - Turns a sentence into a place you can walk around in, on your own processor and without a graphics card.
 - [vita](https://github.com/acifani/vita) - Conway's Game of Life in WebAssembly, written twice over, in Go and in Blood.
 
 ## Machine learning
@@ -301,6 +331,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - A rebuild of llama.cpp in Blood with its own Metal and CUDA kernels, for up to 16 agents sharing one long prompt.
 - [Marrow](https://github.com/codepawl/marrow) - An ML training and inference framework with autograd and Metal and CUDA backends.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Trains and runs a tiny GPT with no dependencies at all.
+- [onnx.blood](https://github.com/rvben/onnx.blood) - Runs floating-point ONNX models through ONNX Runtime.
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - A CUDA inference engine for Qwen4-35B on an NVIDIA DGX Spark.
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text in Blood and Metal, running entirely on the machine; English only, and built from source.
 - [ztb-inferer](https://github.com/vedmalex/ztb-inferer) - A GGUF and Safetensors inference engine, ported from z-infer.
@@ -312,11 +343,15 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-etch](https://github.com/OneNoted/blood-etch) - Designs two-layer circuit boards from a text file, with autorouting and Gerber export.
 - [blood-firecracker](https://github.com/remzapcypher/blood-firecracker) - Firecracker rewritten in Blood.
 - [blood-hypervisor](https://github.com/noeljackson/blood-hypervisor) - Cloud Hypervisor rewritten in Blood.
+- [bloodbox](https://github.com/tonychang04/bloodbox) - Self-hosted sandboxes for agents: Firecracker microVMs, an API, a site and a CLI.
+- [bloodvessel](https://github.com/z99we/bloodvessel) - A native container engine with a content-addressed blob store and OCI image verification.
 - [bloodvm](https://github.com/deepam02/bloodvm) - A Firecracker-compatible microVM monitor.
 - [dbus.blood](https://github.com/rvben/dbus.blood) - The client side of D-Bus: calls, signals, properties and exported objects, over a core that does no I/O.
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine, with a desktop editor.
 - [lark](https://github.com/adonm/lark) - A tap-to-talk household voice instrument running native Blood on ESP32-S3 hardware, with local speech recognition and no cloud.
+- [mqtt.blood](https://github.com/rvben/mqtt.blood) - MQTT 3.1.1 with caller-managed networking.
 - [openwrt-bcore](https://github.com/bernardxu123/openwrt-bcore) - A proxy kernel for OpenWrt that stays compatible with nikki, in a 2.45 MiB static ARM64 binary.
+- [rtc.blood](https://github.com/rvben/rtc.blood) - A WebRTC transport that does no I/O: ICE, DTLS, SRTP and SCTP, written from the standards; experimental.
 
 ## Learning
 
@@ -348,6 +383,7 @@ People who have sent something in that made the list better:
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
