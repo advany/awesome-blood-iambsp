@@ -74,6 +74,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-playground](https://github.com/build-on-blood/blood-playground) - A browser playground for Blood; the site is written in JavaScript and runs on blood-wasm.
 - [blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates and runtime checks for Blood; written in JavaScript.
 - [blood-zig](https://github.com/blazee5/blood-zig) - Builds Blood programs for Linux and Windows from a Mac, with Zig as the linker; written in shell scripts and Zig.
+- [CAAC](https://github.com/lazy9sascha/contract-as-a-code) - Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses; written in Rust.
 
 ## Browsers and rendering
 
