@@ -262,6 +262,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bcp47-langtag](https://github.com/Blood-Libs/bcp47-langtag) - Parses, canonicalises and matches BCP 47 language tags, with Unicode locale identifiers and CLDR likely subtags.
 - [bdock](https://github.com/lilre11/bdock) - Runs Docker on Windows without Docker Desktop, through a small terminal client.
 - [bgit](https://github.com/vilmerfrost/bgit) - A Git library and CLI that starts no processes, with an in-memory merge tree.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - A Git-compatible version control engine written in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - An unofficial AWS SDK, generated from AWS's own Smithy models.
 - [blood-cdp](https://github.com/ohmymex/blood-cdp) - Headless Chrome automation over the DevTools Protocol.
@@ -429,10 +430,13 @@ People who have sent something in that made the list better:
 - [@jonit-dev](https://github.com/jonit-dev) - added ThreeBlood to Games and graphics.
 - [@fancellu](https://github.com/fancellu) - wrote the description for bloodwarden.
 - [@sumeetingenuity](https://github.com/sumeetingenuity) - added blood-builder, and made the case for tooling built for Blood that led to its own section.
+- [@duketopceo](https://github.com/duketopceo) - added Bleed-Git to Developer tools and agents.
+- [@escherize](https://github.com/escherize) - added drip and bm25.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
